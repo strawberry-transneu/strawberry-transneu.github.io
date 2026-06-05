@@ -1,0 +1,2354 @@
+<!DOCTYPE html>
+
+<html style='width:100%; height:100%' lang="uk_ua" data-theme="white">
+
+<head>
+
+	
+	<script>
+	var achbase =[
+
+{ id:'ach_og', title:'ДЕНЬ ВИХІДУ', desc:"позначили #0-ИЙ ВИПУСК як прочитаний." },
+{ id:'ach_intro', title:"ОЗНАЙОМЛЕННЯ", desc:"позначили #1-ИЙ ВИПУСК як прочитаний." },
+{ title:"ГОВІР & ГОМІН", id:'ach_intro_exh', desc:'перевірили всі опції коли говорили з акрилом в міні-грі #1-ОГО ВИПУСКУ'},
+{ title:"БРЕХ І КРИВДА", desc:'збрехали акрилу в міні-грі #1-ОГО ВИПУСКУ', id:'ach_intro_lie'},
+{ title:"НЕСПОДІВАНА ЧЕСНІСТЬ", desc:'сказали правду акрилу в міні-грі #1-ОГО ВИПУСКУ', id:'ach_intro_truth'},
+{ title:"ДУАЛІЗМ", desc:'получили "БРЕХ І КРИВДА" і "НЕСПОДІВАНА ЧЕСНІСТЬ" бо перечитали комікс', id:'ach_intro_truthlie'},
+{ title:"П'ЯТИЛИСНИК", id:'ach_luckyread', desc:'знайшли це досягнення в слоганах на сторінці "читати"'},
+
+];
+
+</script>
+
+  <meta charset="UTF-8">  
+  <meta name="description" content='"Лохи з-під Києва", той самий дивний український вебкомікс на офіційному вебсайті!'>
+  <meta name="keywords" content="вебкомікс">
+  <meta charset="UTF-8" />
+  <title>Losers of Near-Kyiv</title>
+  		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" href="/imgs/favicon.ico">
+  
+      <link rel="stylesheet" type="text/css" href="/fonts/style.css"/>
+  
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+	<style type="text/tailwindcss">
+	@theme {
+  --animate-wiggle: wiggle 7s ease-in-out infinite;  
+  @keyframes wiggle 
+  { 
+    10%, 90% {
+    transform: translate3d(-1px, 0, 0);
+  }
+  
+  20%, 80% {
+    transform: translate3d(2px, 0, 0);
+  }
+
+  30%, 50%, 70% {
+    transform: translate3d(-3px, 0, 0);
+  }
+
+  40%, 60% {
+    transform: translate3d(3px, 0, 0);
+  }
+  }
+  
+	
+	--color-fortext: #380404;
+	--color-buttontext: white;
+	
+	--color-misha: #022270;
+	--color-zaria: #4a9333;
+	--color-acryl: #b99111;
+	--color-dima: #a50505;
+
+	--background-image-pattern-star: url("/imgs/pattern_star.png");
+	--background-image-home: url('/./imgs/bg_checker.png');
+	--background-image-cardboard: url('/./imgs/cardboard.png');
+	--background-image-paper: url('/./imgs/seamless.png');
+	--background-image-darkpaper: url('/./imgs/dark_seamless.png');
+	--color-dark: #59423F;
+	--color-dark-force: #59423F;
+	--color-light: #EBE4DB;
+	--color-light-force: #EBE4DB;
+	
+	--color-highlight: oklch(89.2% 0.058 10.001);
+	--color-white-adapt: white;
+	--color-black-adapt: black;
+
+	
+	--background-image-paper-force: url('/./imgs/seamless.png');
+
+	--font-loverboy: "Loverboy", "Courier New", Courier, monospace; 
+	--font-mau: "Mau", "Courier New", Courier, monospace; 
+	--font-sans: "Comic Sans MS", "Comic Sans", cursive, sans-serif;
+	--font-cmu: "CMU Typewriter Text Regular", "Courier New", Courier, monospace; 
+	--font-block: "block", "Courier New", Courier, monospace;
+	--font-spike: "spike", "Courier New", Courier, monospace;
+	--font-punk: 'block', "Courier New", Courier, monospace;
+		--font-punk2: "block", "Courier New", Courier, monospace;
+		--font-punk3: "block", "Courier New", Courier, monospace;
+		--font-punk4: "block", "Courier New", Courier, monospace;
+
+	}
+	
+	
+  [data-theme='default_dark'] {
+	--background-image-home: url('/./imgs/dark_bg_checker.png');
+	--color-dark: #59423F;
+  }	
+				
+  [data-theme-primary='dark']{
+   --color-dark: white;
+   --color-light: #242020;
+   --color-fortext: #E1D7CC;
+   --color-buttontext: #242020;
+   --color-highlight: black;
+--color-white-adapt: black;
+	--color-black-adapt: white;
+   --background-image-cardboard: url('/./imgs/dark_cardboard.png');
+   --background-image-darkpaper: url('/./imgs/dark_dark_seamless.png');
+   --background-image-paper: url('/./imgs/dark_mode_seamless.png');
+   
+	--background-image-pattern-star: url("/imgs/dark_pattern_star.png");
+  }
+  
+  [data-theme='zaria'] {
+	--background-image-home: url('/./imgs/zaria_bg_checker.png');
+	--color-dark: #59423F;
+  }	
+  
+   [data-theme='zaria_dark'] {
+	--background-image-home: url('/./imgs/zaria_bg_checker_dark.png');
+	--color-dark: #59423F;
+  }	
+  
+  [data-theme='misha'] {
+	--background-image-home: url('/./imgs/misha_bg_checker.png');
+	--color-dark: #59423F;
+  }	
+  
+   [data-theme='misha_dark'] {
+	--background-image-home: url('/./imgs/misha_bg_checker_dark.png');
+	--color-dark: #59423F;
+  }	
+
+  [data-theme='acryl'] {
+	--background-image-home: url('/./imgs/acryl_bg_checker.png');
+	--color-dark: #59423F;
+  }	
+  
+  [data-theme='acryl_dark'] {
+	--background-image-home: url('/./imgs/acryl_bg_checker_dark.png');
+	--color-dark: #59423F;
+  }	  
+
+  [data-theme='dima'] {
+	--background-image-home: url('/./imgs/dima_bg_checker.png');
+	--color-dark: #59423F;
+  }	
+  
+  
+  [data-theme='dima_dark'] {
+	--background-image-home: url('/./imgs/dima_bg_checker_dark.png');
+	--color-dark: #59423F;
+  }	
+  
+  
+  
+  .lonkin{
+  @apply text-rose-200 decoration-2 underline font-black text-[1.1em];
+  }
+  
+  .mirror{
+  display:inline-block; transform: scale(-1, 1);
+  }
+  
+  .flip{
+  display:inline-block; transform: scale(1, -1);
+  }
+  
+  .text-outline{	
+  -webkit-text-stroke: 1px black;
+  text-shadow: 4px 4px 0px black;
+  }
+  
+  .text-outline-5{	
+  -webkit-text-stroke: 0.7px black;
+  text-shadow: 4px 4px 0px black;
+  }
+  
+	a {
+	@apply underline decoration-[3px];
+	}
+
+  
+	blockquote {
+	@apply bg-cardboard bg-size-[100%_100%] text-white py-2 inline-block -skew-x-8;
+	}
+		
+	
+	body {
+	@apply bg-size-[145px];
+	}
+	
+	li{
+	list-style-type: "\2606";
+	margin-left: 1.20em;
+	padding-inline-start: 0.5em;
+	}
+
+	.flex-center{
+	@apply flex justify-center items-center;
+	}
+  
+	@layer base {  
+	
+	h1 {    
+	@apply text-[1.35em] md:text-[1.65em] font-punk;
+	font-weight: 400;}  
+	
+	h2 {    
+	text-size: 1.25em; 
+	font-weight: bold;}
+	
+	h3 {    
+	text-size: 1.20em; 
+	margin-left: 1em;
+	font-weight: bold;}
+	
+	u {
+	@apply decoration-2;
+	}
+		
+	.rainbow-order > *:nth-child(1n){
+	@apply bg-rose-300;
+	}
+	
+	.rainbow-order > *:nth-child(2n){
+		@apply bg-orange-200;
+
+	}
+		.rainbow-order > *:nth-child(3n){
+		@apply bg-cyan-200;
+
+	}
+	
+	.rainbow-order > *:nth-child(4n){
+		@apply bg-blue-200;
+
+	}
+	
+	.dima-border{
+	border-image-slice: 4% 3% 5% 2%;
+border-image-width: 0.3em 0.3em 0.3em 0.3em;
+border-image-outset: 0px 0px 0px 0px;
+border-image-repeat: stretch stretch;
+border-image-source: url("/imgs/border_dima.png");
+border-style: solid;
+	}
+	
+	
+	.acryl-border{
+	border-image-slice: 4% 3% 5% 2%;
+border-image-width: 0.3em 0.3em 0.3em 0.3em;
+border-image-outset: 0px 0px 0px 0px;
+border-image-repeat: stretch stretch;
+border-image-source: url("/imgs/border_acryl.png");
+border-style: solid;
+	}
+	
+		.rainbow-order-hover > *:nth-child(1n of :not(.hidden)){
+	@apply bg-rose-300 hover:bg-rose-400;
+	}
+	
+	.rainbow-order-hover > *:nth-child(2n of :not(.hidden)){
+		@apply bg-orange-200 hover:bg-orange-300;
+
+	}
+		.rainbow-order-hover > *:nth-child(3n of :not(.hidden)){
+		@apply bg-cyan-200 hover:bg-cyan-300;
+
+	}
+	
+	.rainbow-order-hover > *:nth-child(4n of :not(.hidden)){
+		@apply bg-blue-300 hover:bg-blue-400;
+
+	}
+	
+	
+	.button:not(.button-none), button:not(.button-none) {
+	border: solid 4px black;
+	@apply px-[0.3em] py-[0.5em] md:px-[0.4em] md:py-[0.2em] hover:bg-[url("/imgs/dark_mode_seamless.png")] font-bold text-white bg-dark bg-darkpaper bg-size-[120px] text-buttontext;
+	box-shadow: 3px 3px 0px 0px rgba(40,0,0,0.7);
+	
+	margin: 2px;
+
+	text-decoration: none !important;
+	}
+	
+	
+	
+  
+	}
+	
+	.jolly-text{
+--color1: #1FD537;
+--color2: #E40010;
+background: repeating-linear-gradient(
+45deg,
+var(--color1),
+var(--color1) 30px,
+var(--color2) 30px,
+var(--color2) 60px
+);
+background-clip: text;
+color: transparent;
+-webkit-background-clip: text;
+animation: 40s linear 0s infinite move;
+}
+
+@keyframes move {
+from {
+background-position: 0px;
+}
+to {
+background-position: 1000px;
+}
+}
+	
+	</style>
+	
+	
+<style>
+
+ @keyframes squish {
+  0%   {
+    transform: scaleY(100%);
+
+	}
+  100%  {
+    transform: scaleY(99%) translateY(1%) scaleX(101%);
+
+	}
+}
+
+.squishing {
+  animation-name: squish;
+  animation-iteration-count: 2;
+  animation-duration: 0.1s;
+  animation-direction: alternate;
+} 
+</style>
+
+
+<link rel="stylesheet" href="https://webcomicring.org/js/comicring.css">
+
+<style>
+#webcomicwebring{
+margin: 0px!important;  
+}
+</style>
+
+
+</head>
+
+
+<body class='addtransitions font-cmu text-[1.15em] md:text-[1.25em] bg-home text-fortext min-w-0'>
+<div class='flex justify-center items-center flex-col *:min-w-0'>
+<div id='normal' class='min-w-0 *:min-w-0 hidden w-[100%] md:w-[95%] lg:w-[85%]'>
+
+<header class='flex flex-row gap-1 m-2 justify-between items-center'>
+
+<a class='inline-block w-[35%] md:w-[18%] h-auto' href="/uk-ua/">
+
+<img class='' src="/imgs/ua_logo.png" alt='homepage'>
+
+
+</a>
+
+<div class='lg:hidden block w-full text-fortext bg-light'><button id='menu-btn' class='w-full'>= МЕНЮ</button></div>
+
+
+<div aria-hidden="true" id="menu" class="fixed z-[9999] top-0 left-0 w-[100%] md:w-[80%] h-full bg-[#3d2621] overflow-y-auto text-white p-4 shadow-lg transform -translate-x-full transition-transform duration-300 ease-out lg:hidden">
+
+<button id="close-btn" class="z-[9999] text-white text-[1.5em] absolute top-2 right-4 px-4 ">X </button>
+ <nav class='h-full'>
+
+
+<div class='relative  flex flex-col *:py-2 *:text-[1.1em] *:text-fortext *:bg-light gap-4'>
+
+<a href="" id='ua_link_1' class='justify-self-start'>🌎 ENG</a>
+
+
+<a href="/uk-ua/">🏡головна</a>
+
+
+<a href="/uk-ua/read">📚читати</a>
+
+
+<div id='community_link_m'>
+<a href="/uk-ua/community">🌻спільнота</a>
+</div>
+
+<div id='help_link_m'>
+<a href="/uk-ua/help_us">❣️ЯК ДОПОМОГТИ?</a>
+</div>
+
+<a href='/uk-ua/content_warnings'>⚠️ попередження</a>
+
+<div class='flex gap-2 flex-row '>
+<button class='p-0 bg-dark-force text-light-force bg-none border-0' aria-hidden="true" onclick='setThemePrimary("default"); setTheme("default");'>☀️ СВІТЛА ТЕМА</button>
+<button class='p-0 bg-dark-force text-light-force bg-none border-0' aria-hidden="true" onclick='setThemePrimary("dark"); setTheme("default_dark");'>🌒 ТЕМНА ТЕМА</button>
+</div>
+
+<button aria-label='open user settings menu' onclick='togglePFPMenu();' class='text-light-force! flex justify-center items-center m-0 p-0 border-0 gap-2'>
+
+<div class='inline-block relative w-12 h-12 gap-2 *:absolute *:top-0 *:left-0 *:w-full aspect-square aspect-1/1'>
+<img alt='user options' class='z-1  top-0 bottom-0 w-full h-full  pfp  '>
+
+<div class='l0 h-full z-2 ' style=' background-size: 100% 100%; background-image: linear-gradient(to right, rgba(255,0,0,0), rgba(255,0,0,0));  '></div>
+
+<div class='l3 h-full z-5' style=' background-size: 100% 100%;  background-image: linear-gradient(to right, rgba(255,0,0,0), rgba(255,0,0,0)); '></div>
+
+<div style=' background-size: 100% 100%; background-image: linear-gradient(to right, rgba(255,0,0,0), rgba(255,0,0,0)); clip-path: polygon(100% 0%, 100% 100%, 50% 100%, 50% 93%, 93% 93%, 93% 7%, 50% 7%, 50% 0%);' 
+class='  l2 absolute z-4 h-full '>
+</div>
+
+<div style='background-size: 100% 100%;  background-image: linear-gradient(to right, rgba(255,0,0,0), rgba(255,0,0,0)); clip-path: polygon(0% 0%, 0% 100%, 100% 100%, 100% 7%, 93% 7%, 93% 93%, 7% 93%, 7% 7%, 100% 7%, 100% 0%);' 
+class='absolute z-3 h-full l1  '>
+</div></div>
+<div>НАЛАШТУВАННЯ КОРИСТУВАЧА</div> 
+
+</button>
+
+<ul id='pfpmenu' class='hidden w-full absolute p-2 z-10 top-[100%]'>
+
+<li>привітик, <span class='username'></span>!</li>
+<li><a href='/uk-ua/./settings'>⚙️ налаштування</a></li>
+</ul>
+
+
+</div>
+</nav>
+
+</div>
+
+
+
+
+
+<nav class='hidden lg:flex relative bg-cardboard bg-cover flex-grow flex-1 grid grid-cols-4 grid-rows-1 justify-end items-center flex-row self-stretch *:bg-light gap-4 text-[0.9em]'>
+
+<!--<a href="/uk-ua">🇺🇦 укр</a>-->
+<a href="" id='ua_link_2' class='justify-self-start'>🌎 ENG</a>
+
+
+<a href="/uk-ua/">🏡головна</a>
+
+
+<a href="/uk-ua/read">📚читати</a>
+
+
+<div id='community_link'>
+<a href="/uk-ua/community">🌻спільнота</a>
+</div>
+
+<div id='help_link'>
+<a href="/uk-ua/help_us">❣️ЯК ДОПОМОГТИ?</a>
+</div>
+<a href='/uk-ua/content_warnings'>⚠️ попередження</a>
+
+<button class='p-0 bg-light bg-none border-0' aria-hidden="true" onclick='setThemePrimary("default"); setTheme("default");'>☀️</button>
+<button class='p-0 bg-light bg-none border-0' aria-hidden="true" onclick='setThemePrimary("dark"); setTheme("default_dark");'>🌒</button>
+
+<button aria-label='open user settings menu' onclick='togglePFPMenu();' class='m-0 p-0 border-0  mr-12'>
+
+<div class='relative w-12 h-12 gap-2 *:absolute *:top-0 *:left-0 *:w-full aspect-square aspect-1/1'>
+<img alt='user options' class='z-1  top-0 bottom-0 w-full h-full  pfp  '>
+
+<div class='l0 h-full z-2 ' style=' background-size: 100% 100%; background-image: linear-gradient(to right, rgba(255,0,0,0), rgba(255,0,0,0));  '></div>
+
+<div class='l3 h-full z-5' style=' background-size: 100% 100%;  background-image: linear-gradient(to right, rgba(255,0,0,0), rgba(255,0,0,0)); '></div>
+
+<div style=' background-size: 100% 100%; background-image: linear-gradient(to right, rgba(255,0,0,0), rgba(255,0,0,0)); clip-path: polygon(100% 0%, 100% 100%, 50% 100%, 50% 93%, 93% 93%, 93% 7%, 50% 7%, 50% 0%);' 
+class='  l2 absolute z-4 h-full '>
+</div>
+
+<div style='background-size: 100% 100%;  background-image: linear-gradient(to right, rgba(255,0,0,0), rgba(255,0,0,0)); clip-path: polygon(0% 0%, 0% 100%, 100% 100%, 100% 7%, 93% 7%, 93% 93%, 7% 93%, 7% 7%, 100% 7%, 100% 0%);' 
+class='absolute z-3 h-full l1  '>
+</div></button>
+
+
+<script>
+let UA_URL = window.location.href.replace("uk-ua", "en");
+document.getElementById("ua_link_1").href=UA_URL;
+document.getElementById("ua_link_2").href=UA_URL;
+</script>
+
+<ul id='pfpmenu2' class='hidden md:max-w-[20vw] absolute p-2 z-10 top-[100%]'>
+<!--
+<li>ACHIEVEMENTS</li>
+<li>THEME SELECTOR</li>
+<li>PROFILE PICTURES</li>
+-->
+<li>привітик, <span class='username'></span>!</li>
+<li><a href='/uk-ua/./settings'>⚙️ налаштування</a></li>
+</ul>
+
+<!--
+<button onclick='setTheme("default");'>no theme</button>
+<button onclick='setTheme("misha");'>misha</button>
+<button onclick='setTheme("acryl");'>acryl</button>
+<button onclick='setTheme("dima");'>dima</button>
+<button onclick='setTheme("zaria");'>zaria</button>
+-->
+</nav>
+</header>
+
+<main class='flex m-2 md:m-4 justify-center items-center flex-col min-w-0 bg-light'>
+
+
+
+<div class='w-full'>
+
+
+<div class='w-full bg-black bg-size-[300px] flex-center flex-col'>
+
+
+
+
+
+
+
+<!-- 
+
+<div class='text-white bg-black flex-center flex-col'>
+<h2>CONTENT WARNINGS SPECIFIC TO THIS CHAPTER ONLY:</h2>
+<p>fire | death threats | single clumsy mention of deadly diseases </p>
+</div>
+
+
+-->
+
+
+<!-- if its a normal page like page 30 then everything is fine lol . i could make page 31 a lost page hehe -->
+
+
+<!--fucking game in here ig-->
+
+
+<div class='flex flex-col flex-center w-full md:w-5/6 '>
+
+
+
+<!-- MUSIC PLAYER -->
+<div class='text-black w-full'>
+<audio id='music' loop></audio>
+<!--
+<button onclick='pauseAudio();'>pause music (PLACEHOLDER)</button>
+-->
+</div>
+
+<!-- THE BOX WITH THE GAME -->
+<div id='gamebox_LOAD' class='bg-white w-full h-[50vh] text-black font-bold'>БУДЬ ЛАСКА, ПОЧЕКАЙТЕ. СТОРІНКА ЗАВАНТАЖУЄТЬСЯ. </div>
+<div class='bg-black text-light-force border-t-2 border-dashed w-full py-1 px-2 text-center'>  <small> [ КЛАЦНІТЬ НА ГРУ АБО НАТИСНІТЬ "Z" ЩО Б ПРОЧИТАТИ НАСТУПНИЙ ДІАЛОГ. ЯК ЗАВЕРШИТЕ СВОЇ СПРАВИ, НАЖМІТЬ НА ОПЦІЮ З ➡️ ]</small></div>
+
+<section  id='gamebox' style='background-image: url("/imgs/comics_1_game/_.png");' class='bg-contain relative flex flex-col w-full h-full bg-white aspect-3/2 text-dark-force '>
+
+<!-- NEXT BUTTON. ONCLICK OF THE GAME BASICALLY -->
+
+<button class='z-15 button-none absolute h-full w-full' onclick='next_dialogue();' id='nextAction'></button>
+
+<!-- DIMA BUBBLES -->
+
+<div id='d_thought' style='' class='z-9 md:bg-transparent bg-white/70 bg-size-[70%] absolute  md:bottom-[auto] bottom-[0%] left-[0%] md:left-[2%]  w-full md:top-[2%] md:w-[38%] p-2 text-[0.8em] md:text-[0.94em] font-bold md:text-[1.45vw] text-black'>
+DIMA THOUGHT</div>
+
+
+<div id='d_text' class='z-9 dima-border inline-block skew-x-2 skew-y-1 bg-paper-force bg-size-[70%] bg-white absolute left-[3%] top-[55%] w-[35%] p-4  md:text-[1.45vw] font-bold text-black'>
+DIMA TEXT</div>
+
+<!-- ACRYL BUBBLES -->
+
+<div id='a_text' class='z-9 acryl-border bg-paper-force bg-size-[70%] bg-white absolute right-[2%] top-[7%] w-[45%] p-4 -skew-y-3 skew-x-2 *:-skew-x-2 *:skew-y-3 md:text-[1.45vw] font-bold text-black'>
+ACRYL TEXT
+</div>
+
+
+<!-- SPRITE BOXES -->
+
+<div style='background-image: url("/imgs/comics_1_game/d_neu.png")' id='d_exp' class='z-2 absolute w-full h-full bg-size-[100%_100%] top-0 left-0'>
+
+<div id='d_exp_new' class='z-3 absolute top-0 left-0 w-full h-full bg-size-[100%_100%]'>
+</div>
+
+</div>
+
+<div style='background-image: url("/imgs/comics_1_game/a_l_neu.png")' id='a_exp' class='z-4 absolute w-full h-full bg-size-[100%_100%] top-0 left-0'>
+
+<div id='a_exp_new' class='z-5 absolute top-0 left-0 w-full h-full bg-size-[100%_100%]'>
+</div>
+
+</div>
+
+
+<!-- CHOICES LIST -->
+
+<div id='choices_list' class='z-50 flex flex-col *:w-full border-black-600 bg-white border-4 absolute right-[8%] bottom-[5%] w-[60%] p-2 text-[0.95em] *:!bg-none rainbow-order-hover text-dark'>
+
+</div>
+
+</section>
+
+<!-- DOWN NOTE -->
+
+<div id='d_text_mobile' class='z-9 text-black dima-border text-[0.9em] inline-block skew-x-1 skew-y-1 bg-paper-force bg-size-[70%] bg-white w-full p-4  font-bold '>
+DIMA TEXT</div>
+
+<div id='a_text_mobile' class='z-9 text-black acryl-border text-[0.9em] inline-block bg-paper-force bg-size-[70%] bg-white w-full p-4 -skew-y-1 skew-x-1  font-bold'>
+ACRYL TEXT
+</div>
+
+
+<div id='choices_list_mobile' class='z-50 flex flex-col *:w-full gap-1 border-4 w-full p-2 text-[0.95em] *:!bg-none rainbow-order-hover text-dark'>
+
+</div>
+
+</div>
+
+
+
+<script>
+
+function isMobile() {
+  const minWidth = 768; // Minimum width for desktop devices
+  return window.innerWidth < minWidth || screen.width < minWidth;
+}
+
+if (isMobile()) {
+  document.getElementById('choices_list').remove();
+   document.getElementById('d_text').remove();
+  document.getElementById('a_text').remove();
+    document.getElementById('d_text_mobile').id='d_text';
+  document.getElementById('a_text_mobile').id='a_text';
+
+  document.getElementById('choices_list_mobile').id='choices_list';
+} else {
+  document.getElementById('choices_list_mobile').remove();
+   document.getElementById('d_text_mobile').remove();
+  document.getElementById('a_text_mobile').remove();
+
+}
+
+// MUSIC SECTION
+var musicc = document.getElementById("music"); 
+
+function playAudio(iddd) {
+  // "mondayhopes_oj_on_the_table.mp3"
+  musicc.src="/sounds/" + iddd;  
+  musicc.volume=0;
+  musicc.play(); 
+  $('#music').animate({volume: 0.065}, 1000);
+} 
+
+function pauseAudio() { 
+ $('#music').animate({volume: 0}, 1000);
+					setTimeout(
+					function() 
+					{
+   musicc.pause(); 
+
+					}, 1010);
+
+} 
+
+// PRESET VARIABLES
+
+
+let start_choices=[
+{title: "що з правилами?", act:"rules_dialogue"},
+{title: `ім'я "Акрил"`, act:"name_dialogue"},
+{title: "мистецтво", act:"art_dialogue"},
+{title: "інтереси", act:"hobbies_dialogue"},
+{unlockable: true, title: "твоя нога", act:"leg_dialogue"},
+{unlockable: true, title: "кого ти чекав при вході? ➡️", act:"door_dialogue"},
+];
+
+let theatre_choices=[
+{title: "ТЕАТРАЛЬНЕ", act:"theatre_dialogue"}, //this is so fucking funny
+];
+
+let gf_choices=[
+{title: "збрехати про свою подругу чиїм хлопцем ти прикидався один день в дитинстві <br>(100% то була моя справжня дівчина)", act:"lie_dialogue"}, 
+{title: "сказати правду про свою подругу чиїм хлопцем ти прикидався один день в дитинстві <br>(в мене ніколи не було справжньої дівчини)", act:"truth_dialogue"}, 
+];
+
+let start_dialogue=[
+{ per:'dt', text:"я не знаю як балакати з людьми. <small>рятуйте...</small>", d_exp:'neu' }, //dt = dima thought ; d = dima ; a = acryl 
+{ per:'a', text:"на мене дивишся?", d_exp:'worry_a_talk', a_exp:'l_tease_talk', musicPlay:"mondayhopes_oj_on_the_table.mp3"},
+{ per:'d', text:"я...", d_exp:'worry_talk', a_exp:'l_neu'},
+{ per:'dt', text:"як мені на щось таке навіть відповісти?", hide:['#d_text'],  d_exp:'worry_blush'},
+{ per:'a', text:"слухай, як хочеш поговорити, давай поговоримо! це просто.", a_exp:'l_close_talk', hide:["#d_thought"], d_exp:'worry_a_blush'},
+{ per:'dt', text:"...", d_exp:'worry_blush', a_exp:'l_neu'},
+{ per:'dt', text:"певно, я <i>міг би</i> познайомитися з ним трохи ближче.", d_exp:'worry_blush'},
+{ per:'dt', text:"певно, я <i>міг би</i> познайомитися з ним трохи ближче. <br> але що спитати?"},
+{ choices: start_choices }
+];
+
+let rules_dialogue=[
+{ per:'d', text:"що з правилами?", d_exp:'neu_talk', a_exp:'l_neu'},
+{ per:'a', text:"вау, а тобі не все одно? гм... ну...", d_exp:'neu', a_exp:'r_surprised'},
+{ per:'a', text:"це був папірець з усілякими вказівками, написаний <u class='decoration-misha'>мішою</u>.", a_exp:'r_neu_talk'},
+{ per:'d', text:"я знаю це, але... ", d_exp:'neu_talk', a_exp:'r_neu'},
+{ per:'d', text:"я знаю це, але... <br>нащо поверх малювати?", hide:['#a_text'], d_exp:'worry_a_talk'},
+{ per:'a', text:"хотілося виплескнути почуття. ", d_exp:'worry_a', a_exp:'r_neu_talk'},
+{ per:'a', text:"хотілося виплескнути почуття. <br> чи є щось символічніше за сторінку з правилами для такого малюнка?", d_exp:'neu'},
+{ per:'d', text:"ось як.", d_exp:'neu_talk', a_exp:'r_neu'},
+{ per:'a', text:"і, якщо без базару, ", d_exp:'neu', hide:['#d_text'], a_exp:'l_annoyed'},
+{ per:'a', text:"і, якщо без базару, <br> їх там так багато, чел, я не впевнений будь-хто справді їх читає."},
+{ per:'dt', text:"хочу заперечити і сказати що <b>я<b> б прочитав їх, втім...", a_exp:'l_bored'},
+{ per:'dt', text:"хочу заперечити і сказати що <b>я<b> б прочитав їх, втім...<br> я дислексик...", d_exp:'worry_blush'},
+{ per:'d', text:"що з ними станеться тепер?", d_exp:'neu_talk', hide:['#d_thought']},
+{ per:'a', text:"хз. я ставлю на те що міша їх з нуля знову напише.", a_exp:'l_close_talk', d_exp:'neu'},
+{ per:'dt', text:"<b>З НУЛЯ??</b>", d_exp:'amused', a_exp:'l_close', hide:['#d_text']},
+{ choices: start_choices, unlock:"door_dialogue"},
+
+]
+
+
+let name_dialogue=[
+{ per:'d', text:"тож... акрил.", d_exp:'neu_talk', a_exp:'l_neu'},
+{ per:'a', text:"так?", d_exp:'neu', a_exp:'l_neu_talk'},
+{ per:'d', text:"<u class='decoration-acryl'>акрил</u> це...", d_exp:'neu_talk', a_exp:'l_neu'},
+{ per:'d', text:"<u class='decoration-acryl'>акрил</u> це... твоє прізвисько."},
+{ per:'d', text:"<u class='decoration-acryl'>акрил</u> це... твоє прізвисько.<br> митець, малюнки, фарба. розумію.", d_exp:'neu_talk'},
+{ per:'d', text:"але як тебе, е..."},
+{ per:'d', text:"але як тебе, е... <b><i>НАСПРАВДІ</i></b> звуть?", d_exp:'worry_a_gasp'},
+{ per:'a', text:"акрил.", d_exp:'worry_a', a_exp:'l_neu_talk' },
+{ per:'d', text:"...не може бути.", d_exp:'worry_a_talk', a_exp:'l_bored'},
+{ per:'a', text:"слухай, мене <b>всі</b> звуть акрил. <br> навіть міша.", d_exp:'worry_a', a_exp:'l_annoyed' },
+{ per:'a', text:"слухай, мене <b>всі</b> звуть акрил. <br> навіть міша. <br> тоооож, ось тобі моє ім'я!"},
+{ per:'dt', text:"так сильно не хоче говорити...?", hide:['#d_text'], a_exp:'l_bored' },
+{ per:'dt', text:`може його справжнє ім'я занадто іноземне для інших людей, тож він більше любить своє прізвисько...`, d_exp:'worry'},
+{ per:'dt', text:"якщо так, можу зрозуміти..."},
+
+{ choices: start_choices, unlock:"door_dialogue" },
+
+]
+
+let art_dialogue=[
+{ per:'d', text:"ти... графічним дизайном займаєшся? ", d_exp:'neu_talk', a_exp:'l_okay'},
+{ per:'d', text:"це... е... насправді, я думаю це достатньо круто...", d_exp:'worry_talk'},
+{ per:'a', text:"аааа, та, ні, таке собі.", a_exp:'r_annoyed'},
+{ per:'a', text:"звісно дякую, але мені не дуже це подобається.", hide:['#d_text']},
+{ per:'d', text:"що?", d_exp:'amused', a_exp:'l_bored'},
+{ per:'a', text:"графічний дизайн це, звісно, &quot; достатньо круто &quot; , але...", a_exp:'l_annoyed', d_exp:'worry_a'},
+{ per:'a', text:"графічний дизайн це, звісно, &quot; достатньо круто &quot; , але... це не моя улюблена річ.", a_exp:'l_annoyed', d_exp:'worry_a'},
+{ per:'d', text:"тоді що є...?", d_exp:'worry_a_talk'},
+{ per:'a', text:"<b>ТЕАТРАЛЬНЕ</b>, бро.", a_exp:'l_excited_talk', d_exp:'worry_a'},
+
+{ choices: theatre_choices, a_exp:'l_excited',},
+
+]
+
+
+let theatre_dialogue=[
+{ per:'a', text:"актори. ", a_exp:'l_excited_talk'},
+{ per:'a', text:"актори. фільми."},
+{ per:'a', text:"актори. фільми. вистави. "},
+{ per:'a', text:"актори. фільми. вистави. мюзикли."},
+{ per:'a', text:"актори. фільми. вистави. мюзикли. <br> о господи <b>ОБОЖНЮЮ</b> мюзикли."},
+{ per:'a', text:"ти якісь знаєш?", a_exp:'l_close_talk',},
+{ per:'dt', text:"ні. жодного. нуль. ніколи.", d_exp:'worry', a_exp:'l_close',},
+{ per:'dt', text:"хоча, взагалі, може...", d_exp:'worry_a', a_exp:'l_neu'},
+{ per:'d', text:"дізней ж враховується? ", d_exp:'worry_a_talk'},
+{ per:'a', text:"не може бути що б дізней НЕ враховувався.", d_exp:'worry_a', a_exp:'l_tease_talk', hide:['#d_thought']},
+{ per:'a', text:"не знаю однієї людини якій б не сподобалася гарна дізнеєвська пісня."},
+{ per:'d', text:"...", hide:["#a_text"], a_exp:'l_tease'},
+{ per:'d', text:"...якщо ти так сильно любиш театр, чому б просто...", d_exp:'worry_talk'},
+{ per:'d', text:"...якщо ти так сильно любиш театр, чому б просто...<br>не займатися цим?", a_exp:'l_bored', d_exp:'worry_a_talk'},
+{ per:'a', text:"а. ахах. весела річ,", a_exp:'l_annoyed', d_exp:'worry_a'},
+{ per:'a', text:"нога.", a_exp:'r_annoyed', hide:["#d_text"], d_exp:'worry_a_talk'},
+{ per:'dt', text:"<b>блять.</b> я міг би й здогадатися...", d_exp:'worry_talk'},
+{ choices: start_choices, unlock:"leg_dialogue", a_exp:'l_bored'},
+
+]
+
+let hobbies_dialogue=[
+
+{ per:'d', text:"чим... інтересуєшся?", d_exp:'neu_talk'},
+{ per:'a', text:"ой, та всім.", a_exp:'l_okay_talk', d_exp:'neu'},
+{ per:'a', text:"тобто, не всім-всім?", a_exp:'r_neu_talk',},
+{ per:'a', text:"багатьма речами.", a_exp:'l_neu_talk'},
+{ per:'a', text:"мода."},
+{ per:'a', text:"мода. мистецтво.  "},
+{ per:'a', text:"мода. мистецтво. театр. "},
+{ per:'a', text:"мода. мистецтво. театр. астрономія."},
+{ per:'a', text:"астрологія теж-"},
+{ per:'a', text:"астрологія теж- лиш як хобі.", a_exp:'r_neu_talk',},
+{ per:'a', text:"аніме дивлюся.", a_exp:'l_neu_talk',},
+{ per:'a', text:"аніме дивлюся. фільми."},
+{ per:'a', text:"аніме дивлюся. фільми. в ігри граю."},
+{ per:'a', text:"знаєш, то таке."},
+
+{ per:'a', text:"але ось ти ...", a_exp:'l_tease_talk'},
+
+{ per:'a', text:"але ось ти ... певно, маєш якийсь неймовірний, унікальний інтерес про який жодному слова не даєш?", a_exp:'r_close_talk'},
+
+{ per:'dt', text:"е-е.", d_exp:'worry_a', a_exp:'l_close'},
+{ per:'dt', text:"що мені йому сказати ? "},
+{ per:'dt', text:"що мені йому сказати ?  що я 'моїх великих поней' у дитинсті дивився?", d_exp:'worry'},
+
+{ per:'d', text:"в мене нічого.", d_exp:'worry_talk', a_exp:'l_tease'},
+
+{ per:'a', text:"...", d_exp:'worry_a_blush'},
+
+{ per:'dt', text:"блять!"},
+{ per:'dt', text:"блять! <br>він баче що я брешу..."},
+
+{ per:'dt', text:"мене як книгу читати..."},
+{ per:'dt', text:"мене як книгу читати..."},
+
+{ per:'d', text:"ти ігри любиш? які?", d_exp:'worry_a_talk', a_exp:'l_bored'},
+
+{ per:'a', text:"шутери від першого лиця, бейбііі!!", a_exp:'l_close_talk', d_exp:'worry_a'},
+
+{ per:'dt', text:"ох. йому ТАКІ ігри подобаються.", a_exp:'l_okay'},
+
+{ per:'dt', text:" бля.", d_exp:'worry'},
+
+{ per:'dt', text:"я занадто тривожний для них..."},
+
+{ per:'a', text:"а, і типу мійкрафт теж.", a_exp:'l_neu_talk', d_exp:'worry_a'},
+
+{ per:'d', text:"ох. чудово.", d_exp:'neu_talk', a_exp:'l_neu'},
+
+{ per:'d', text:"обожнюю мійкрафт."},
+
+{ per:'a', text:"можу поставити нам сервер..?", a_exp:'l_tease_talk', d_exp:'neu', saveCookie:'intro_buildblock_unlocked'},
+
+{ per:'dt', text:"цей хлопець знає як знаходити друзів...", a_exp:'l_tease', d_exp:'smile'},
+
+{ choices: start_choices, unlock:"door_dialogue"},
+
+]
+
+let leg_dialogue=[
+
+{ per:'d', text:"твоя нога...", d_exp:'worry_talk',  a_exp:'l_bored'},
+{ per:'d', text:"як... як це... сталося?", d_exp:'worry_a_talk',  a_exp:'l_bored'},
+{ per:'a', text:"не скажу.", musicPause:true, d_exp:'worry_a_gasp',  a_exp:'l_annoyed'},
+{ per:'d', text:"що- чому?", d_exp:'amused', a_exp:'l_bored'},
+{ per:'a', text:"це весела таємничка про мене, чи ні? ", d_exp:'worry_a_talk', a_exp:'r_close_talk'},
+{ per:'a', text:"ууу, що у цього хлопця з ногою, це був нещасний випадок чи може...", a_exp:'r_neu_talk', d_exp:'worry_a'},
+{ per:'a', text:"ууу, що у цього хлопця з ногою, це був нещасний випадок чи може... <i>щось інше...?</i>", a_exp:'l_tease_talk'},
+
+{ per:'a', text:"ми зустрілися хвилину тому, але тобі вже так цікаво дізнатися про мене~", a_exp:'l_close_talk'},
+{ per:'a', text:"ми зустрілися хвилину тому, але тобі вже так цікаво дізнатися про мене~ нащо мені це прибирати?", a_exp:'l_neu_talk'},
+
+{ per:'d', text:"я просто...", d_exp:'worry_a_talk', a_exp:'l_neu'},
+{ per:'dt', text:"хвилююся за тебе?", d_exp:'worry'},
+
+{ per:'a', text:"якщо СПРАВДІ хочеш знати, я розкажу тобі. рано чи пізно.", d_exp:'worry_a', a_exp:'l_okay_talk'},
+
+{ per:'dt', text:"... ну, доки твій лікар знає...", musicPlay:"mondayhopes_oj_on_the_table.mp3", d_exp:'worry', a_exp:'l_okay'},
+
+{ choices: start_choices, unlock:"door_dialogue"},
+
+]
+
+let door_dialogue=[
+
+{ per:'d', text:"кого ти чекав при вході?", d_exp:'worry_a_talk'},
+{ per:'a', text:"га?", d_exp:'worry_a', a_exp:'l_bored'},
+{ per:'d', text:"коли я лише прийшов, я пам'ятаю як ти хотів когось побачити.", a_exp:'l_bored', d_exp:'worry_a_talk'},
+{ per:'a', text:"...oх! екс!", d_exp:'worry_a', a_exp:'r_surprised'},
+{ per:'d', text:"екс?", d_exp:'worry_a_talk', a_exp:'r_annoyed'},
+{ per:'a', text:"так. екс. колишню, тобто.", d_exp:'worry_a'},
+{ per:'a', text:"от щойно було таке неприємне розставання... ", d_exp:'worry_a'},
+{ per:'a', text:"от щойно було таке неприємне розставання...  <br> я думав вона повна милашка, але вона все одно мене залишила. "},
+{ per:'a', text:"але, знаєш, я вже декілька днів сиджу та чекаю коли вона повернеться і віддасть мені речі які я в неї залишив, але вона просто...", a_exp:'r_annoyed'},
+{ per:'a', text:"... не приходить?"},
+
+{ per:'d', text:"...відстій.", a_exp:'r_bored', d_exp:'worry_a_talk'},
+{ per:'a', text:"як в тебе з романтикою?", a_exp:'l_neu_talk', musicPause:true, d_exp:'worry_a_gasp'},
+{ per:'d', text:"а?", a_exp:'l_tease'},
+{   per:'a', text:"ну, не може бути що в ТЕБЕ з усіх людей не має дівчини... *миг*", a_exp:'l_tease_talk'},
+{ per:'d', text:"а- я-", d_exp:'worry_gasp', a_exp:'l_tease'},
+{ musicPlay: "michelcMusic_stranger.wav", per:'dt', text:"ДІВЧИНА. ДІВЧИНА? В МЕНЕ НІКОЛИ НЕ БУЛО ДІВЧИНИ!!! ЩО РОБИТИ ЩО РОБИТИ ЩО РОБИТИ.", d_exp:'amused'},
+
+{  choices: gf_choices },
+]
+
+let lie_dialogue=[
+
+{ per:'d', text:"я... мав декого раніше.", d_exp:'worry_gasp'},
+{ per:'a', text:"справді?", d_exp:'worry', a_exp:'l_neu_talk'},
+{ musicPause:true, per:'d', text:"так.  вона була моєю подругою, але...", d_exp:'worry_a_gasp', a_exp:'l_neu'},
+{ per:'d', text:"так.  вона була моєю подругою, але..<br>ми розсталися.",  d_exp:'worry_a_talk', achDisplay:"ach_intro_lie"},
+{ per:'d', text:"tнасравді, це не були реальн-"},
+{ per:'d', text:"насравді, це не були реальн- РЕАЛЬНО СЕРЙОЗНІ-", a_exp:'l_tease', d_exp:'worry_gasp'},
+{ per:'d', text:"насравді, це не були реальн- РЕАЛЬНО СЕРЙОЗНІ- <br>стосунки.", d_exp:'worry_a_talk', a_exp:'l_neu',},
+{ per:'d', text:"в мене ніколи не було...", d_exp:'worry_a_gasp'},
+{ per:'d', text:"в мене ніколи не було... дівчини...", d_exp:'worry_a_talk'},
+{ per:'d', text:"в мене ніколи не було... дівчини... прям ось так..."},
+{ per:'a', text:"гм. тоді...", a_exp:'l_bored', d_exp:'worry_a'},
+{ per:'a', text:"як в тебе з хлопцями?", a_exp:'l_close_talk'},
+
+
+{ per:'d', text:"я...", a_exp:'l_tease', d_exp:'neu_talk'},
+{ per:'d', text:"чекай.", d_exp:'neu'},
+{ per:'d', text:" "},
+{ per:'d', text:`ти що, питаєш чи я гей ?`, d_exp:'worry_a_talk'},
+
+{ per:'a', text:"oй.", a_exp:'r_surprised', d_exp:'worry_a'},
+{ per:'a', text:"а."},
+{ per:'a', text:"тобто.", a_exp:'final1'},
+{ per:'a', text:"ти"},
+{ per:'a', text:"тиии"},
+{ per:'a', text:"тиииии", d_exp:'amused'},
+{ per:'a', text:"тииииии НЕ", a_exp:'final2'},
+{ per:'a', text:"тииииии НЕЕЕЕ"},
+{ per:'a', text:"тииииии НЕЕЕЕЕЕ"},
+{ per:'a', text:"тииииии НЕЕЕЕЕЕЕЕЕ Г"},
+{ per:'a', text:"тииииии НЕЕЕЕЕЕЕЕЕ ГЕЕЕ"},
+{ per:'a', text:"тииииии НЕЕЕЕЕЕЕЕЕ ГЕЕЕЕЕЕЙ" , a_exp:'final3'},
+{ per:'a', text:"тииииии НЕЕЕЕЕЕЕЕЕ ГЕЕЕЕЕЕЙ...?", d_exp:'amused'},
+
+{ done: true },
+
+]
+
+
+let truth_dialogue=[
+
+{ per:'d', text:"я... мав декого раніше.", d_exp:'worry_a_gasp'},
+{ per:'a', text:"справді?", d_exp:'worry_a',  a_exp:'l_neu_talk'},
+{ musicPause:true, per:'d', text:"так, але...", d_exp:'worry_a_talk',  a_exp:'l_neu'},
+{ per:'d', text:"так, але... це не були... реальні стосунки.", d_exp:'worry_talk', achDisplay:"ach_intro_truth",  a_exp:'l_bored'},
+{ per:'d', text:"вона мені була просто подруга, і я..."},
+{ per:'d', text:"вона мені була просто подруга, і я... хотів щось довести собі?", d_exp:'worry_a_gasp'},
+{ per:'d', text:"тож... одного разу ми прикинулися парою, але.", d_exp:'worry_a_talk'},
+{ per:'d', text:"в мене ніколи не було..."},
+{ per:'d', text:"в мене ніколи не було... дівчини...", d_exp:'worry_talk'},
+{ per:'d', text:"в мене ніколи не було... дівчини... прям ось так."},
+{ per:'a', text:"цікаво... тоді...", a_exp:'r_surprised'},
+{ per:'a', text:"як в тебе з хлопцями? ані краще?", a_exp:'l_close_talk'},
+
+{ per:'d', text:"я...", a_exp:'l_neu', d_exp:'neu_talk'},
+{ per:'d', text:"чекай.", d_exp:'neu'},
+{ per:'d', text:" "},
+{ per:'d', text:`ти що, питаєш чи я гей ?`, d_exp:'worry_a_talk'},
+
+{ per:'a', text:"oй.", a_exp:'r_surprised', d_exp:'worry_a'},
+{ per:'a', text:"а."},
+{ per:'a', text:"тобто.", a_exp:'final1'},
+{ per:'a', text:"ти"},
+{ per:'a', text:"тиии"},
+{ per:'a', text:"тиииии", d_exp:'amused'},
+{ per:'a', text:"тииииии НЕ", a_exp:'final2'},
+{ per:'a', text:"тииииии НЕЕЕЕ"},
+{ per:'a', text:"тииииии НЕЕЕЕЕЕ"},
+{ per:'a', text:"тииииии НЕЕЕЕЕЕЕЕЕ Г"},
+{ per:'a', text:"тииииии НЕЕЕЕЕЕЕЕЕ ГЕЕЕ"},
+{ per:'a', text:"тииииии НЕЕЕЕЕЕЕЕЕ ГЕЕЕЕЕЕЙ" , a_exp:'final3'},
+{ per:'a', text:"тииииии НЕЕЕЕЕЕЕЕЕ ГЕЕЕЕЕЕЙ...?", d_exp:'amused'},
+
+{ done: true },
+
+
+]
+
+//PLEASE INCLUDE HOBBIES DIALOGUE
+
+// CHOICES ENGINE 
+
+function generateChoices(current_choices){
+
+
+const choicebox = document.getElementById('choices_list');
+choicebox.innerHTML=''; // clearing the box of all options
+
+for (const choice of current_choices) {
+  const newButton = document.createElement("button");  
+  let new_act='hideAllFast(); currDialogueCount=0; currDialogueBranch='+choice.act+'; currDialogueBranchName="'+ choice.act +'"; next_dialogue();'
+  newButton.setAttribute("onClick", new_act);
+  newButton.innerHTML=choice.title;
+  choicebox.appendChild(newButton);
+  
+  let temporary = (choice.act).toString();
+  
+  
+  if (choice.unlockable){
+  
+  let temporary_2=temporary+'_unlocked';
+  if( (localStorage.getItem(temporary_2))=='true'){
+  newButton.classList.remove('hidden');
+  newButton.classList.add('block');
+  }else{
+  newButton.classList.add('hidden');
+  newButton.classList.remove('block');
+  }
+  }
+  
+  
+  console.log(temporary+' < is temporary');
+  
+  console.log(localStorage.getItem(temporary) + ' < is the data we get from temporary')
+  if( (localStorage.getItem(temporary))=="true" ){
+  newButton.classList.add('hidden');
+  newButton.classList.remove('block');
+
+  }
+  
+  
+  }
+  
+  
+  
+}
+
+
+// WEBSITE LOAD FUNCTION:
+
+document.addEventListener( "DOMContentLoaded", function(){
+
+localStorage.setItem("start_dialogue", false);
+localStorage.setItem("rules_dialogue", false);
+localStorage.setItem("name_dialogue", false);
+localStorage.setItem("art_dialogue", false);
+localStorage.setItem("hobbies_dialogue", false);
+
+localStorage.setItem("theatre_dialogue", false);
+
+localStorage.setItem("lie_dialogue", false);
+localStorage.setItem("truth_dialogue", false);
+
+
+localStorage.setItem("leg_dialogue_unlocked", false);
+localStorage.setItem("leg_dialogue", false);
+
+localStorage.setItem("door_dialogue", false);
+localStorage.setItem("door_dialogue_unlocked", false);
+
+
+
+hideAllFast();
+
+next_dialogue();
+
+});
+
+
+// ON ENTER
+
+window.addEventListener("keydown", function(e) {
+  if (e.code === "KeyZ") {
+    e.preventDefault();
+    document.getElementById("nextAction").click();
+	
+  }else if (e.key === "z"){
+      e.preventDefault();
+    document.getElementById("nextAction").click();
+
+  }
+}); 
+
+
+function hideAllFast(){
+
+$("#choices_list").hide();
+$("#d_thought").hide();
+$("#d_text").hide();
+$("#a_text").hide();
+
+}
+
+function hideAll(){
+
+$("#choices_list").fadeOut(500);
+$("#d_thought").fadeOut(500);
+$("#d_text").fadeOut(500);
+$("#a_text").fadeOut(500);
+
+}
+
+// nextAction
+
+let currDialogueBranch=start_dialogue;
+let currDialogueBranchName="start_dialogue";
+let currDialogueCount=0;
+
+function next_dialogue(){
+if (currDialogueCount < currDialogueBranch.length){
+text_Engine(currDialogueCount);
+
+currDialogueCount+=1;
+}
+
+}
+
+
+// TEXT ENGINE HELLO BBG!
+
+
+function text_Engine(key){
+			let line = currDialogueBranch[key];
+			
+			// DETERMINES WHO SPEAKS
+			
+			if (line.per == 'dt') {
+					$("#d_thought").fadeIn(500);
+					$("#d_thought").html('('+line.text+')');
+			}else if(line.per == 'd'){
+					$("#d_text").fadeIn(500);
+					if (isMobile()) {
+					$("#d_text").html('ДІМА: '+line.text);					
+					}else{
+					$("#d_text").html(line.text);
+					}
+
+			}else if(line.per == 'a'){
+					$("#a_text").fadeIn(500);
+					if (isMobile()) {
+					$("#a_text").html('АКРИЛ: '+line.text);					
+					}else{
+					$("#a_text").html(line.text);
+					}					
+			}
+			
+			
+			// CHECKS ADDITIONAL SETTINGS
+			
+			
+				if (line.hide) { // this gotta be an array btw
+					for (var i in line.hide) {
+						console.log(line.hide[i]);
+						$(line.hide[i]).stop();
+						$(line.hide[i]).fadeOut(500);
+					}
+				}
+				
+				
+				if (line.d_exp) { 
+				
+				//					$("#d_exp").addClass('squishing');
+
+					$("#d_exp_new").fadeOut(0);
+					document.getElementById('d_exp_new').style.backgroundImage="url( /" + "imgs/comics_1_game/d_" + line.d_exp +".png " + ")";
+					
+					$("#d_exp_new").fadeIn(105);
+
+					setTimeout(
+					function() 
+					{
+						document.getElementById('d_exp').style.backgroundImage="url( /" + "imgs/comics_1_game/d_" + line.d_exp +".png " + ")";
+
+				// 					$("#d_exp").removeClass('squishing');
+					}, 80); 
+				}
+				
+				if (line.a_exp) { 
+					$("#d_exp_new").fadeOut(0);
+					document.getElementById('a_exp_new').style.backgroundImage="url( /" + "imgs/comics_1_game/a_" + line.a_exp +".png " + ")";
+					
+					$("#a_exp_new").fadeIn(105);
+
+					setTimeout(
+					function() 
+					{
+						document.getElementById('a_exp').style.backgroundImage="url( /" + "imgs/comics_1_game/a_" + line.a_exp +".png " + ")";
+
+					}, 80);
+					  
+				}
+		
+		
+			if (line.unlock) {
+				let temporaryy = (line.unlock.toString()+'_unlocked');
+				localStorage.setItem(temporaryy, true);
+			}
+			
+			if (line.choices) {
+					$("#choices_list").fadeIn(2000);
+					generateChoices(line.choices);
+			}
+			
+			
+			if (line.saveCookie) {
+				let temporaryy = (line.saveCookie.toString());
+				localStorage.setItem(temporaryy, true);
+			}
+			
+			if (line.achDisplay){
+					showNewAchievement(line.achDisplay);
+			}
+			
+			
+			if (line.musicPause){
+			pauseAudio();
+			}
+			
+						
+			if (line.musicPlay){
+			playAudio(line.musicPlay)			
+}
+			
+			if (line.done) {
+			window.location.href = "./31.html";
+			}
+			
+			
+			if (currDialogueCount==0) {
+			localStorage.setItem(currDialogueBranchName, false);
+			}
+			
+			if (currDialogueCount>0) {
+			localStorage.setItem(currDialogueBranchName, true);
+			}
+			
+}
+</script>
+
+
+
+<!-- PRELOAD IMAGES -->
+<div class='opacity-[1%]' id='preload_img'>
+<img src='/imgs/comics_1_game/d_amused.png'>
+<img src='/imgs/comics_1_game/d_neu.png'>
+<img src='/imgs/comics_1_game/d_neu_talk.png'>
+<img src='/imgs/comics_1_game/d_neu_gasp.png'>
+<img src='/imgs/comics_1_game/d_worry.png'>
+<img src='/imgs/comics_1_game/d_worry_blush.png'>
+<img src='/imgs/comics_1_game/d_worry_gasp.png'>
+<img src='/imgs/comics_1_game/d_worry_talk.png'>
+<img src='/imgs/comics_1_game/d_smile.png'>
+<img src='/imgs/comics_1_game/d_smile_talk.png'>
+<img src='/imgs/comics_1_game/d_worry_a_blush.png'>
+<img src='/imgs/comics_1_game/d_worry_a_gasp.png'>
+<img src='/imgs/comics_1_game/d_worry_a.png'>
+<img src='/imgs/comics_1_game/d_worry_a_talk.png'>
+
+<img src='/imgs/comics_1_game/a_final1.png'>
+<img src='/imgs/comics_1_game/a_final2.png'>
+<img src='/imgs/comics_1_game/a_final3.png'>
+<img src='/imgs/comics_1_game/a_l_annoyed.png'>
+<img src='/imgs/comics_1_game/a_l_bored.png'>
+<img src='/imgs/comics_1_game/a_l_close.png'>
+<img src='/imgs/comics_1_game/a_l_close_talk.png'>
+<img src='/imgs/comics_1_game/a_l_excited.png'>
+<img src='/imgs/comics_1_game/a_l_excited_talk.png'>
+<img src='/imgs/comics_1_game/a_l_neu.png'>
+<img src='/imgs/comics_1_game/a_l_neu_talk.png'>
+<img src='/imgs/comics_1_game/a_l_okay.png'>
+<img src='/imgs/comics_1_game/a_l_okay_talk.png'>
+<img src='/imgs/comics_1_game/a_l_tease.png'>
+<img src='/imgs/comics_1_game/a_l_tease_talk.png'>
+<img src='/imgs/comics_1_game/a_r_annoyed.png'>
+<img src='/imgs/comics_1_game/a_r_bored.png'>
+<img src='/imgs/comics_1_game/a_r_neu.png'>
+<img src='/imgs/comics_1_game/a_r_neu_talk.png'>
+<img src='/imgs/comics_1_game/a_r_surprised.png'>
+
+<script>
+//LOADING SCRPTPTTT
+var boxess=document.getElementById('preload_img');
+
+var gamebox=document.getElementById('gamebox');
+
+var gameLOAD=document.getElementById('gamebox_LOAD');
+
+
+document.addEventListener("DOMContentLoaded", (event) => {
+  console.log("DOM fully loaded and parsed");
+  gamebox.style.display='none';
+  gameLOAD.style.display='block';
+});
+
+window.addEventListener("load", (event) => {
+  console.log("page is fully loaded");
+  gameLOAD.style.display='none';
+  gamebox.style.display='block';
+  boxess.style.display='none';
+});
+
+</script>
+
+
+</div>
+
+
+<!-- :3 -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class='flex-center flex-wrap gap-2 mb-4'>
+
+
+
+<a class='text-white button md:order-none -order-2' href='29'>↩️ назад</a>
+
+
+
+
+<a class='text-white button' href='/uk-ua/read'>🏠</a>
+
+<button class='text-white' onClick='savePage(); alert("СТОРІНКУ ЗБЕРЕЖЕНО!");'>💾зберегти </button>
+
+<div class='button'>
+<input type="checkbox" id="autosaveCheck"> 
+<label class='text-white' for="autosaveCheck">⭐автозбереження <span></span></label>
+</div>
+
+
+<button class='text-white' onClick='loadPage();'>📥завантажити </button>
+
+
+
+
+
+
+
+</section>
+
+
+
+<div class='flex flex-row gap-2 mr-[17%] text-[0.9em] w-full text-white items-center justify-end '>
+<a id='jumppage_button' class='button'>перейти</a>
+<label for="jumppage" class='text-white inline-block'> до сторінки №</label>
+<input class='text-white inline-block' oninput="document.getElementById('jumppage_button').href='./'+this.value+'.html'" id='jumppage' name='page' type='number' max='83' step='1' min='1'><span>?</span>
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<script>
+
+function checkVisible(elm) {
+  var rect = elm.getBoundingClientRect();
+  var viewHeight = Math.max(document.documentElement.clientHeight, window.innerHeight);
+  return !(rect.bottom < 0 || rect.top - viewHeight >= 0);
+}
+
+
+var comic;
+
+window.onload = function() {
+
+
+
+const searchparams = new Proxy(new URLSearchParams(window.location.search), {
+  get: (searchParams, prop) => searchParams.get(prop),
+});
+// Get the value of "some_key" in eg "https://example.com/?some_key=some_value"
+let params = searchparams.do; // "some_value"
+
+
+if (params=='load'){
+console.log('LOADING...');
+loadPage();
+}
+
+
+
+
+
+let zz=localStorage.getItem('autosaveOn'); 
+
+if(zz=='true'){
+
+if (getData('comics_1_page')!==1){
+savePage();
+console.log()
+}
+document.getElementById("autosaveCheck").checked = true;
+
+}else{
+document.getElementById("autosaveCheck").checked = false;
+}
+
+
+}; // ^ ON PAGE LOAD, DECORATIVE
+
+
+
+
+
+const checkbox2 = document.getElementById('autosaveCheck');
+
+checkbox2.addEventListener('change', (event) => {
+  if (event.currentTarget.checked) {
+	setData('autosaveOn', true);
+	savePage();
+  } else {
+	setData('autosaveOn', false);
+  }
+}) // ^ ON CHANGE OF "autosave" CHECK, CHANGES STUFF
+
+
+
+/*The above is for the "read" i think ^ the below is for save and load*/
+
+function savePage(){
+
+
+
+localStorage.setItem('comics_1_page', 30);
+
+
+
+
+}
+
+function loadPage(){
+
+if (localStorage.getItem('comics_1_page')){
+let yyy = localStorage.getItem('comics_1_page');
+window.location.href = './'+localStorage.getItem('comics_1_page');
+}else{
+alert('Збереження не знайдено! О ні!');
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+document.title="поговоримо? | Losers of Near-Kyiv";
+
+
+
+
+
+
+</script>
+
+
+<script>
+function showBox(y) {
+console.log('yay');
+  document.getElementById(y+'_box').classList.toggle('hidden');
+}
+</script>
+
+
+</div>
+
+
+
+
+</main>
+
+<footer id='footer' class='bg-cardboard text-white flex-col bg-cover flex-center text-right p-5 text-[0.95em] md:p-2'>
+
+<div>
+
+<div class='flex flex-col md:flex-row gap-2'>
+
+<div class='flex flex-row gap-2'>
+<a href="https://www.pinterest.com/losersofnearkyiv/" target="_blank"><img alt='pinterest' class='hover:scale-111 ease-in-out duration-100 w-20 h-20 -rotate-6' src="/imgs/sm_pinterest.png"></a>
+<a href="https://ko-fi.com/losersofnearkyiv" target="_blank"><img alt='ko-fi' class='hover:scale-111 ease-in-out duration-100 w-20 h-20 rotate-8' src="/imgs/sm_ko-fi.png"></a>
+<a href="https://neocities.org/site/losersofnear-kyiv" target="_blank"><img alt='neocities' class='hover:scale-111 ease-in-out duration-100 w-20 h-20 -rotate-5' src="/imgs/sm_neocities.png"></a>
+<a href="https://www.tumblr.com/losers-of-near-kyiv" target="_blank"><img alt='tumblr' class='hover:scale-111 ease-in-out duration-100 w-20 h-20 rotate-12' src="/imgs/sm_tumblr.png"></a>
+</div>
+
+<div>
+<a href='/uk-ua/sitecredits'>цей вебсайт був зроблений з картону </a> <br> 👍 хостинг: <a href='https://neocities.org'>neocities</a> <br> 
+</div>
+
+</div>
+
+
+</div>
+
+
+
+<div class='pb-2'>
+лохи з-під києва 🄯 <span id='year'></span> | <a href="/uk-ua/contact">зв'язатися?</a> | 
+<a href='https://losersofnear-kyiv.neocities.org/'>
+<img class='inline-block' src='/imgs/button.gif'>
+</a>
+</div>
+
+<div class='hidden *:transition-colors *:duration-2000 *:ease-in-out'></div>
+
+
+
+ </footer>
+ 
+</div>
+
+<div id='new_ach' style='display:none;' class='grid grid-cols-[1fr_6fr] justify-center items-center fixed md:right-4 z-404 right-0 bottom-0 md:bottom-4 bg-white text-black w-[99vw] md:w-[70vw] lg:w-[40vw] p-2 gap-2 border-black border-4'>
+<audio src='/sounds/yippie.mp3' id='ach_sound'></audio>
+<img id='new_ach_img' src='/imgs/achievements/example.png'>
+<p class='text-[0.9em]'><small><a href='/uk-ua/settings' target='_blank'>нове досягнення! ⭐</a></small><br><b id='new_ach_title'>TITLE:</b><span id='new_ach_desc'>
+LOREM KLSH FLKSDHF LK  SHL:A H DKLSD HFLK  SAHD L SHFDKLS FHLDSFK HSDLK HSD LF DHSFKLDHS FKLSDH FS
+</span></p>
+</div>
+
+
+
+<div id='spoiler_screen' class='hidden w-full min-h-[100vh] bg-size-[200px_200px] text-black-adapt bg-pattern-star top-0 z-4444 flex lg:justify-center items-center flex-col'>
+
+<div class='block lg:fixed lg:left-0 lg:top-0 lg:w-[25%] w-full  text-[0.85em]   z-5555 '>
+<button onclick='localStorage.setItem("spoiler_state", "true"); location.reload();' class='button-none  w-full hover:bg-cyan-200 bg-cyan-100  p-2 text-black'>
+не любиш "туторіали" чи злам 4-ої стіни? клацніть сюди щоб пропустити цю частину! </button>
+
+
+<div class='*:py-2 w-full hidden lg:flex flex-row *:w-full mt-2 gap-2'>
+<button class='p-0 bg-white-adapt text-black-adapt bg-none border-0 shadow-none' aria-hidden="true" onclick='setThemePrimary("default"); setTheme("default");'>☀️ СВІТЛА ТЕМА</button>
+<button class='p-0 bg-white-adapt text-black-adapt bg-none border-0 shadow-none' aria-hidden="true" onclick='setThemePrimary("dark"); setTheme("default_dark");'>🌒 ТЕМНА ТЕМА</button>
+</div>
+</div>
+
+
+
+
+<div class='w-[95%] md:w-[70%] lg:w-[47%] *:w-full min-h-[80vh] justify-center flex flex-col items-center z-5555'>
+<div class=' bg-white-adapt text-black-adapt p-3 my-2'>
+
+
+<div id='talk_question' class=''>...ТИ ТУТ ВПЕРШЕ?</div>
+
+</div>
+<div class=' bg-white-adapt text-black-adapt p-3 my-2'>
+
+<div id='talk_options' class='flex gap-2 flex-col'>
+<button onclick='opt_first();'>Е... НАПЕВНО?</button>
+<button onclick='opt_notfirst();'>НІ, Я ЗНАЮ ВСЕ ЩО ВІДБУЛОСЯ В КОМІКСІ-ОЗНАЙОМЛЕННІ. МИ ВЖЕ БАЧИЛИСЬ.</button>
+</div>
+
+
+</div>
+
+<div class='lg:hidden block'>
+<div class='*:py-2 w-full *:w-full gap-2 flex flex-row mt-2'>
+<button class='p-0 bg-white-adapt text-black-adapt bg-none border-0 shadow-none' aria-hidden="true" onclick='setThemePrimary("default"); setTheme("default");'>☀️ СВІТЛА ТЕМА</button>
+<button class='p-0 bg-white-adapt text-black-adapt bg-none border-0 shadow-none' aria-hidden="true" onclick='setThemePrimary("dark"); setTheme("default_dark");'>🌒 ТЕМНА ТЕМА</button>
+</div> 
+</div>
+
+<div class='block lg:fixed lg:right-0 lg:bottom-0 lg:w-[25%] w-full  text-[0.85em]   z-5555 '>
+<a href='/en' class='button-none w-full hover:bg-zinc-800 bg-black  p-2 text-white'>&#x1F1FA;&#x1F1E6; english language</a>
+</div>
+
+
+</div>
+
+
+
+</div>
+
+<div id='cw_screen' style='display: none;' class='w-full h-full bg-size-[200px_200px] text-black bg-[url("/imgs/pattern_star.png")]  top-0 z-4440 flex justify-center items-center flex-col py-10 px-10 md:px-20'>
+
+</div>
+
+
+<script>
+    const menuBtn = document.getElementById('menu-btn');
+    const closeBtn = document.getElementById('close-btn');
+    const menu = document.getElementById('menu');
+
+    function toggleMenu() {
+        menu.classList.toggle('-translate-x-full'); 
+    }
+
+    menuBtn.addEventListener('click', toggleMenu);
+    closeBtn.addEventListener('click', toggleMenu);
+</script>
+
+<script>
+
+function togglePFPMenu(){
+document.getElementById('pfpmenu').classList.toggle('hidden');
+document.getElementById('pfpmenu2').classList.toggle('hidden');
+}
+
+
+function setCookie(name, value) {
+    localStorage.setItem(name, value);  // set. also its not fr a cookie lol its localstorage
+}
+
+function getCookie(name) {
+    return localStorage.getItem(name);  // get value
+}
+
+
+function setTheme(a){
+if(a==='default'){
+document.getElementsByTagName("HTML")[0].setAttribute("data-theme", null); 
+setCookie('theme', null);
+}else{
+document.getElementsByTagName("HTML")[0].setAttribute("data-theme", a); 
+setCookie('theme', a);
+}
+}
+
+function setThemePrimary(a){
+
+if(a==='default'){
+document.getElementsByTagName("HTML")[0].setAttribute("data-theme-primary", null); 
+setCookie('primary-theme', null);
+}else{
+document.getElementsByTagName("HTML")[0].setAttribute("data-theme-primary", a); 
+setCookie('primary-theme', a);
+}
+
+}
+
+
+</script>
+
+
+<script>
+
+//THE SCRIPT FOR THE ONES ENTERING THIS. WOAH.
+
+
+ 
+// const isFirst=localStorage.getItem();
+
+ 
+// const isFirst=localStorage.getItem();
+const s_screen=document.getElementById('spoiler_screen');
+const cw_screen=document.getElementById('cw_screen');
+
+const normal=document.getElementById('normal');
+const footer=document.getElementById('footer');
+
+const talk_question=document.getElementById('talk_question');
+const talk_options=document.getElementById('talk_options');
+
+//if there is no spoiler state
+
+
+if(!localStorage.getItem("spoiler_state")){
+s_screen.classList.remove('hidden');
+normal.classList.add('hidden');
+footer.style.display = 'none';
+
+
+}else{
+s_screen.classList.add('hidden');
+normal.classList.remove('hidden');
+normal.style.display = 'block';
+footer.style.display = 'flex';
+}
+
+
+function opt_first(){
+talk_question.innerHTML="...ТОДІ, ВІТАЮ. ЦЕ ОФІЦІЙНИЙ ВЕБСАЙТ ЛОХІВ З-ПІД КИЄВА!";
+talk_options.innerHTML=
+`
+<button onclick='opt_empty()'>ПУСТОВАТО.</button>
+`
+;
+
+}
+
+
+
+function opt_empty(){
+talk_question.innerHTML=`ПУСТОВАТО? НАПЕВНО, ХАХА. ПРОБАЧ. <br> НІ, НАСПРАВДІ ЦЕЙ САЙТ ТАК НЕ ВИГЛЯДАЄ. АЛЕ... МЕНІ ЗДАВАЛОСЯ ЩО ТИ ТУТ ЗАРАДИ ІСТОРІЇ, ЧИ НЕ ТАК?`;
+talk_options.innerHTML=
+`
+<button onclick='opt_spoilersLocked("read");'>ТАК! Я ВЖЕ ЗНАЮ ПРО НЕЇ! ПРОСТО ДАЙ ПРОЧИТАТИ!</button>
+<button onclick='opt_story()'>МОЖЕШ РОЗКАЗАТИ МЕНІ ПРО ЦЮ ІСТОРІЮ?</button>
+<button onclick='opt_siteNote()'>...Я ХОЧУ ПОБАЧИТИ ВЕБСАЙТ...</button>
+
+`
+;
+
+}
+
+
+
+function opt_story(){
+talk_question.innerHTML=`ДОБРЕ. 
+
+ДАВАЙ Я ЗНАЙДУ ОПИС... <br>
+<div class='text-center italic'>
+<img alt='Losers of Near-Kyiv' src="/imgs/logo.png" class='ease-in-out transition-all duration-1100 hover:scale-105 h-[3em] inline'>
+
+це це КОНЦЕПТ <strong class='underline decoration-3 decoration-dashed decoration-[#a50505]'>АНІМОВАНОГО ВЕБСЕРІАЛУ</strong>, який наразі існує як мультимедійний проект – переважно <strong>ВЕБКОМІКС</strong>.
+<b>ЧОТИРИ СУСІДА ПО КІМНАТІ:</b> <b class='text-dima'>ДІМА</b>, <b class='text-acryl'>АКРИЛ</b>, <b class='text-zaria'>ЛУЧЕЗАР</b> та <b class='text-misha'>МІХЕЙ</b> всі живуть як студенти у вигаданій, трохи більш фентезійній версії <a target='_blank' href='https://en.wikipedia.org/wiki/Kyiv_Oblast'>КИЇВСЬКОЇ ОБЛАСТІ</a>.
+<br>
+</p>
+</div>
+
+<!-- REVIEWS GO HERE -->
+<br>
+ЦЕ <b>ПОВСЯКДЕННІСТЬ</b> & <b>КОМЕДІЯ</b> ... <br>
+...АЛЕ НАПЕВНО, ТИ ВЖЕ ПРО ВСЕ ЦЕ ЗНАЄШ. ХОЧЕШ ПІТИ І ПРОЧИТАТИ?`;
+
+talk_options.innerHTML=
+`
+<button onclick='opt_read()'>ТАК!</button>
+<button onclick='opt_siteNote()'>НАСПРАВДІ, Я ХОЧУ ПОДИВИТИСЯ НА ВЕБСАЙТ.</button>
+`
+;
+
+}
+
+function opt_read(){
+talk_question.innerHTML=`ЧУДОВО.`;
+talk_options.innerHTML=
+`
+<button onclick='opt_spoilersLocked("read")'>[ ВІДКРИТИ КОМІКС ]</button>`
+}
+function opt_siteNote(){
+talk_question.innerHTML=`ПРОСТО ХОЧУ ПОВІДОМІТИ: ВЕЛИКА ЧАСТИНА ЦЬОГО ВЕБСАЙТА БУДЕ ЗАКРИТА ДОКИ КОРИСТУВАЧ НЕ ПРОЧИТАЄ КОМІКС-ОЗНАЙОМЛЕННЯ. І ЦЕ НАЙКРАЩИЙ ДОСВІД ЯКЩО ДЛЯ ТЕБЕ ЦЕ ВПЕРШЕ, АЛЕ...
+<small>[якщо захочеш побачити все навіть без читання коміксу, це можна зробити в ⚙️ налаштуваннях.]</small>
+
+
+`;
+talk_options.innerHTML=
+`
+<button onclick='opt_spoilersLocked()'>ЗРОЗУМІЛО! ДЯКУЮ!</button>`
+}
+
+
+function opt_notfirst(){
+talk_question.innerHTML="ОХ. ЦЕ ДОБРЕ. ЯКЩО ТАК, ТО ГАДАЮ ЩО ТИ ХОЧЕШ ПОБАЧИТИ ВСЕ ЩО ЦЕЙ ВЕБСАЙТ МОЖЕ ТОБІ ДАТИ, БЕЗ МЕНЕ І МОГО ВТРУЧАННЯ. АЛЕ... ЯКЩО СУМНІВАЄШСЯ, АБО ХОЧЕШ ПОЛУЧИТИ ПОВНИЙ ПЕРШИЙ ДОСВІД... ЦЕ... ТАКОЖ МОЖЛИВО.";
+talk_options.innerHTML=
+`
+<button onclick='opt_spoilersUnlocked()'>Я ХОЧУ ПОБАЧИТИ ВЕСЬ ВЕБСАЙТ. </button>
+<button onclick='opt_fakenewperson()'>НАСПРАВДІ, НІ, Я НЕ ХОЧУ СПОЙЛЕРІВ. ЗАБУДЬ МЕНЕ І СТАВСЯ ДО МЕНЕ ЯК ДО НОВОЇ ЛЮДИНИ.</button>
+`
+;
+
+}
+
+function opt_fakenewperson(){
+talk_question.innerHTML=`ЗАБУТИ ТЕБЕ? Я... Я НЕ ХОЧУ.`;
+talk_options.innerHTML=
+`
+<button onclick='opt_forget()'>ПРОШУ?</button>
+`
+;
+}
+
+function opt_forget(){
+talk_question.innerHTML=`...<small>НУ, ТВОЄ РІШЕННЯ НІЧОГО НЕ ЗНАЧИТЬ, ЕГЕ-Ж?</small> <br>БО ЦЕ ЛИШ ОЗНАЧАЄ ЩО МИ ЗНОВУ ПОБАЧИМОСЯ. <br> ДО НАСТУПНОЇ ЗУСТРІЧИ.`;
+talk_options.innerHTML=
+`
+<button onclick='website_spoilersLocked()'>[ ВІДКРИТИ ВЕБСАЙТ ]</button>
+`
+;
+}
+
+
+function opt_spoilersUnlocked(){
+talk_question.innerHTML="СПОДІВАЮСЯ ЩО ТИ НЕ ПОШКОДУЄШ ЦИМ ВИБІРОМ. НАПЕВНО МЕНІ ТРЕБА СКАЗАТИ ЩОСЬ ПРИЄМНЕ ТОБІ... <br> <div class='w-full text-center font-block text-[1.5em]' style='text-shadow: 0px 0px 2px #00d3ad, 0px 0px 5px #00d3ad, 0px 0px 1px #00d3ad; 0px 0px 10px #00d3ad'>З ПОВЕРНЕННЯМ.</div> <br> <small>[якщо зміниш свій вибір, це можна зробити в ⚙️ налаштуваннях.]</small>";
+talk_options.innerHTML=
+`
+<button onclick='website_spoilersUnlocked();'>ДЯКУЮ.</button>
+`
+;
+
+}
+
+function opt_spoilersLocked(b){
+
+talk_question.innerHTML=`ПРИЄМНОГО ЧИТАННЯ. <img class='inline' src='/imgs/a_star.gif'>`;
+talk_options.innerHTML=`
+
+
+<button onclick='website_spoilersLocked("` + b + `");'>[ ВІДКРИТИ ВЕБСАЙТ ]</button>
+
+`
+
+
+
+
+}
+
+
+function website_spoilersUnlocked(){
+s_screen.classList.add('hidden');
+normal.classList.remove('hidden');
+footer.style.display = 'flex';
+
+localStorage.setItem('spoiler_state', 'false');
+loadSpoil();
+
+
+}
+
+
+function website_spoilersLocked(actions){
+s_screen.classList.add('hidden');
+normal.classList.remove('hidden');
+footer.style.display = 'flex';
+
+localStorage.setItem('spoiler_state', 'true');
+loadSpoil();
+
+}
+let cw_screen_content = `
+
+
+<div class='w-full text-zinc-100 bg-black p-2 md:p-12'>
+
+<h1 class='font-cmu'>
+"ЛОХИ З-ПІД КИЄВА" МАЄ...</h1>
+<small>це попередження про зміст ВСЬОГО КОМІКСУ. наведи/клацни на картки щоб дізнатися більше!</small>
+
+
+<div class="wrapper text-[0.9em] w-full flex-col md:flex-row flex flex-wrap justify-center gap-4">
+  <div aria-haspopup="true" tabindex='1' role='button' class="card md:w-[30%] w-full">
+  <img title="лихослів'я" alt="лихослів'я" class='object-cover' src="/imgs/ua_cw_1.png">
+    <div class="info">
+   <ul>
+            <li>багато хто з персонажів використовують лайку</li>
+			<li>включаючи (але це не повний список) <span class='text-black bg-blue-900 hover:bg-zinc-200 transition-all duration-1000 ease-in-out '>“бля”</span> & <span class='text-black bg-blue-900 hover:bg-zinc-200 transition-all duration-1000 ease-in-out '>“пізда”</span> & <span class='text-black bg-blue-900 hover:bg-zinc-200 transition-all duration-1000 ease-in-out '>“нахуй”</span> та інше</li>
+			<li>більш графічної лайки за це зазвичай немає</li>
+        </ul>
+    </div>
+  </div>
+
+  <div aria-haspopup="true" tabindex='1' role='button' class="card md:w-[30%] w-full">
+  <img title='religions, based off real-life ones' alt='religions, based off real-life ones' class='object-cover' src="/imgs/ua_cw_2.png">
+    <div class="info">
+   <ul>
+            <li>головного героя називають християнином навіть в цьому світі</li>
+			<li>інші релігії також згадуються</li>
+			<li>релігія не показана  в позитивному чи негативному за своєю природою світлі, вона просто існує </li>
+        </ul>
+    </div>
+  </div>
+
+  <div aria-haspopup="true" tabindex='1' role='button' class="card md:w-[30%] w-full">
+  <img title='topics of discrimination' alt='topics of discrimination' class='object-cover' src="/imgs/ua_cw_3.png">
+    <div class="info">
+	<ul><li>мізогінія & расизм & інше існує як і в реальності</li>
+	<li>зовнішня дискримінація (іноді)</li>
+	<li>соціальні норми (зчаста)</li>
+	<li>засвоєння цих норм у формі сорома і ненависті до себе (повсякчас)</li>
+	<li>показано як негативна/нелогічна/упереджена/шкідлива думка</li></ul>
+    </div>
+  </div>
+ 
+  <div aria-haspopup="true" tabindex='1' role='button' class="card md:w-[30%] w-full">
+  <img title='depiction of illness (mental & physical)' alt='depiction of illness (mental & physical)' class='object-cover' src="/imgs/ua_cw_4.png">
+    <div class="info">
+	<ul><li>панічні атаки, емоційні зриви, загострення болю</li>
+	<li>хронічний біль & хвороби </li>
+	<li>часто можна побачити пігулки & мед. обладання (без шприців)</li>
+	<li>ЛзПК <b>уникає</b> тем захворювань що загрожують життю, але один з персонажів незграбно згадує це в 1-ому розділі, лише на секунду.</li>
+	</ul>
+    </div>
+  </div> 
+  
+  
+    <div aria-haspopup="true" tabindex='1' role='button' class="card md:w-[30%] w-full">
+  <img title='implied pre-2022 historical events' alt='implied pre-2022 historical events' class='object-cover' src="/imgs/ua_cw_5.png">
+    <div class="info">
+	<ul><li>події в Україні з 2013-2015 рік не обговорюють детально, але є натяк що все це відбулося</li>
+	<li>радянське минуле Україні іноді згадують</li>
+	<li>на інші історичні події іноді натякають або їх згадують</li>
+	<li>пандемія covid-19 не обговорена</li>
+	</ul>
+    </div>
+  </div> 
+  
+      <div aria-haspopup="true" tabindex='1' role='button' class="card md:w-[30%] w-full">
+  <img title='sometimes, mildly, other sensitive stuff' alt='sometimes, mildly, other sensitive stuff' class='object-cover' src="/imgs/ua_cw_6.png">
+    <div class="info">
+	<ul>
+	<li>інші речі можуть бути згадані</li>
+	<li>перевірьте всю сторінку щоб побачити...</li>
+	<li>попередження до конкретних розділів</li>
+	<li>список тригерів від спільноти на DTDD (англійською)</li>
+	<li>те, чого НЕ БУДЕ в коміксі</li>	
+	</ul>
+    </div>
+  </div> 
+
+  
+  </div>
+
+
+<style>
+
+.card {
+  aspect-ratio: 6/7;
+  background: white;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  transition: 0.8s ease-out;
+
+}
+.card:hover , .card:focus, .card:active{
+}
+.card:hover:before, .card:focus:before, .card:active:before {
+  opacity: 1;
+}
+.card:hover .info, .card:focus .info, .card:active .info{
+  opacity: 1;
+}
+.card:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.95);
+  z-index: 2;
+  transition: 1s;
+  opacity: 0;
+}
+.card img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.card .info {
+  position: relative;
+  z-index: 3;
+  color: white;
+  opacity: 0;
+  transition: 1s;
+  padding: 0.5em;
+}
+.card .info h1 {
+  margin: 0px;
+}
+.card .info p {
+  letter-spacing: 1px;
+  font-size: 15px;
+  margin-top: 8px;
+}
+</style>
+
+ІНШЕ:
+<ul><li>злам четвертої стіни на вебсайті який можна пропустити</li></ul>
+
+<button id='ch_cw' onclick='showBox("ch_cw");' tabindex='1' class='my-2 button-none text-left w-full text-light-force hover:bg-black bg-zinc-800 p-2 text-[1.1em] border-yellow-100 border-4'>клацніть тут щоб побачити ПОПЕРЕДЖЕННЯ ДО КОНКРЕТНИХ РОЗДІЛІВ (можливі маленькі спойлери)</button>
+
+<div id='ch_cw_box' class='w-full hidden py-2'>
+<b>#0-ИЙ ВИПУСК:</b> нічого <br>
+<b>#1-ИЙ ВИПУСК:</b> магічне полум'я | погрози вбивству | одна незграбна згадка смертельних захворювань
+</div>
+
+<div>якщо вам може допомогти більш детальніша інформація щодо можливого вмісту цієї історії, ми рекомендуємо вам перевірити
+ 
+ <a tabindex='1' href='https://www.doesthedogdie.com/media/1605829'> англомовну сторінку <b>DTDD</b> створену спільнотою</a>! (автор також іноді додає інформацію коли треба) <a tabindex='1' href='https://www.doesthedogdie.com/media/1605829'><img alt='does the dog die' class='inline-block hover:scale-111 ease-in-out duration-500 w-20 h-20 rotate-8' src='/imgs/sm_dtdd.png'></a>
+
+ </div>
+
+
+<small>якщо ви маєте специфічний тригер який ніде не вказано але який важливий для вас, <a href='/uk-ua/contact' tabindex='1'>прошу з'вяжіться з нашим колективом і запитайте!</a> 💛 в цьому нема нічого ганебного.
+</small>
+
+
+<h1 class='font-cmu'>
+в "ЛОХАХ З-ПІД КИЄВА" <b class='text-cyan-200'>НЕМАЄ…</b></h1>
+
+<ul>
+<li>❌ <b>хвороб що загрожують життю</b> як частини сюжету</li>
+<li>❌ занадто графічно або жорстоко показаного <b>фізичного насильства</b></li>
+<li>❌ <b>будь-чого окрім маленької кількості крові або старих, завижших шрамів</b></li>
+<li>❌ <b>відверто сексуального контенту</b></li>
+<li>❌ <b>повномасштабного вторгнення в Україну 2022 року</b></li>
+</ul>
+
+
+
+`;
+
+
+
+if(window.location.pathname=='/uk-ua/read'){
+
+if (localStorage.getItem("spoiler_state")){
+
+
+if (localStorage.getItem("hideCW")=="true"){
+cw_screen.innerHTML="";
+cw_screen.style.display='none';
+
+normal.style.display='revert';
+footer.style.display = 'revert';
+document.body.style.backgroundColor='revert';
+
+}else{
+
+normal.style.display='none';
+footer.style.display = 'none';
+
+cw_screen.style.display='block';
+document.body.style.backgroundColor='black';
+cw_screen.innerHTML=cw_screen_content+`<div class='flex gap-4 flex-row w-full'>
+<button onclick='localStorage.setItem("hideCW", "true") ; location.reload(); ' tabindex='1' class='button text-center w-full'>ТАК, ЗВУЧИТЬ НОРМАЛЬНО</button>
+<a href='/uk-ua/' class='button text-center w-full' tabindex='1'>НІ, МОЖЕ ІНШИМ РАЗОМ</a>
+</div>
+
+</div>`;
+}
+
+}
+
+}
+
+
+
+
+function showBox(y) {
+  document.getElementById(y+'_box').classList.toggle('hidden');
+}
+
+
+</script>
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+
+ const d = new Date();
+ let year = d.getFullYear(); 
+
+
+    document.getElementById('year').innerHTML=year;
+	
+if (document.title==='Losers of Near-Kyiv'){
+
+document.title='Лохи з-під Києва';
+}
+
+
+
+function setCookie(name, value) {
+    localStorage.setItem(name, value);  // set. also its not fr a cookie lol its localstorage
+}
+
+function getCookie(name) {
+    return localStorage.getItem(name);  // get value
+}
+
+
+if(getCookie('theme')){
+setTheme(getCookie('theme'));
+}
+
+if(getCookie('primary-theme')){
+setThemePrimary(getCookie('primary-theme'));
+}else{
+
+if(window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        //OS theme setting detected as dark
+		setThemePrimary("dark");
+		setTheme("default_dark");
+}
+
+
+}
+
+
+});
+
+
+	
+function setData(x,y){
+ localStorage.setItem(x, y);
+}
+
+function getData(x){
+localStorage.getItem(x); 
+}
+
+
+
+// REPLACES ALL NAME INSTANCES ACROSS THE SITE WITH YOUR CHOSEN USERNAME
+let checkname=localStorage.getItem('username');
+
+if (!checkname){
+checkname='USERNAME';
+}
+
+const namesArray = document.querySelectorAll(".username"); 
+for (let i = 0; i < namesArray.length; i++) {
+namesArray[i].innerHTML= checkname;
+}
+
+
+
+const cwArray = document.querySelectorAll(".cw_og"); 
+for (let i = 0; i < cwArray.length; i++) {
+cwArray[i].innerHTML=cw_screen_content;
+}
+
+
+
+// SAME AS ABOVE BUT FOR PFPS
+
+let checkpfp=localStorage.getItem('pfp');
+
+if (!checkpfp){
+checkpfp="/imgs/pfps/pfp.jpg";
+}
+const pfpArray = document.querySelectorAll(".pfp"); 
+for (let i = 0; i < pfpArray.length; i++) {
+pfpArray[i].src=checkpfp;
+}
+
+
+var checkpfp0=localStorage.getItem('pfp_layer_0');
+var checkpfp1=localStorage.getItem('pfp_layer_1');
+var checkpfp2=localStorage.getItem('pfp_layer_2');
+var checkpfp3=localStorage.getItem('pfp_layer_3');
+
+
+
+for (let layer = 0; layer < 4; layer++) {
+
+
+if (window['checkpfp' + layer]){
+let currentPfpArray = document.querySelectorAll(".l"+layer); 
+for (let ww = 0; ww < currentPfpArray.length; ww++) {
+
+currentPfpArray[ww].style.backgroundImage=window['checkpfp' + layer];
+}
+}
+
+}
+
+
+
+
+
+function loadSpoil(){
+
+const help_link=document.getElementById('help_link');
+const help_link_m=document.getElementById('help_link_m');
+
+const community_link=document.getElementById('community_link');
+const community_link_m=document.getElementById('community_link_m');
+
+const s_screen=document.getElementById('spoiler_screen');
+
+
+const s_state=localStorage.getItem('spoiler_state');
+
+
+if (s_state==null){
+// localStorage.setItem('spoiler_state', 'true');
+}else{
+
+
+const sdate = new Date();
+
+let dday = sdate.getDate();
+let mmonth = sdate.getMonth() + 1;
+let yyear = sdate.getFullYear();
+
+// This arrangement can be altered based on how we want the date's format to appear.
+let newwDate = `${dday}.${mmonth}.${yyear}`;
+
+if (localStorage.getItem('join_date')==null){
+ localStorage.setItem('join_date', newwDate);
+}
+
+const jdateArray = document.querySelectorAll(".join_date"); 
+for (let i = 0; i < jdateArray.length; i++) {
+jdateArray[i].innerHTML+=localStorage.getItem('join_date');
+}
+
+
+}
+
+if (s_state==='true'){
+help_link.innerHTML= `<p>???</p>`;
+help_link_m.innerHTML= `<p>???</p>`;
+
+community_link.innerHTML = `<p>???</p>`;
+community_link_m.innerHTML = `<p>???</p>`;
+
+
+if (s_screen){
+s_screen.classList.add('hidden');
+normal.classList.remove('hidden');
+
+}
+
+}else if (s_state==='false'){
+
+
+if (s_screen){
+s_screen.classList.add('hidden');
+normal.classList.remove('hidden');
+
+}
+
+
+help_link.innerHTML= `<a href="/uk-ua/help_us">❣️допомога</a>`;
+help_link_m.innerHTML= `<a href="/uk-ua/help_us">❣️допомога</a>`;
+community_link_m.innerHTML= `<a href="/uk-ua/community">🌻спільнота</a>`
+community_link.innerHTML= `<a href="/uk-ua/community">🌻спільнота</a>`
+}
+
+
+
+}
+
+// ON LOAD
+
+document.addEventListener("DOMContentLoaded", (event) => {
+localStorage.setItem('lang', 'uk-UA');
+
+loadSpoil();
+
+
+});
+
+
+</script>
+
+<script>
+// INTRO 1 : TRUTH LIE ACHIEVEMENT SCRIPT 
+
+if (localStorage.getItem('ach_intro_lie') == 'true' && localStorage.getItem('ach_intro_truth') == 'true' && localStorage.getItem('ach_intro_truthlie') !== 'true'){
+showNewAchievement('ach_intro_truthlie');
+}
+
+// INTRO 1 : ALL OPTIONS ACHIEVEMENT SCRIPT 
+
+if (localStorage.getItem('ach_intro_exh') !== 'true'){
+var intervalID = window.setInterval(myCallback, 5000);
+
+function myCallback() {
+if (localStorage.getItem('rules_dialogue') == 'true' && localStorage.getItem('name_dialogue') == 'true' && localStorage.getItem('art_dialogue') == 'true' && localStorage.getItem('door_dialogue') == 'true' && localStorage.getItem('hobbies_dialogue') == 'true' && localStorage.getItem('leg_dialogue') == 'true'){
+showNewAchievement('ach_intro_exh');
+}
+
+}
+}
+
+const new_ach=document.getElementById('new_ach');
+$("#new_ach").hide;
+
+
+
+
+function showNewAchievement(aaa){
+
+let temporaryy = (aaa.toString());
+
+if (localStorage.getItem(temporaryy)!=='true'){
+
+localStorage.setItem(temporaryy, true);
+var ach_sound = document.getElementById("ach_sound"); 
+  ach_sound.volume=0.15;
+  ach_sound.play(); 
+
+
+var x = achbase.find(item => item.id === aaa.toString());
+
+document.getElementById('new_ach_title').innerHTML=x.title+': ';
+document.getElementById('new_ach_desc').innerHTML=" " + x.desc;
+document.getElementById('new_ach_img').src='/imgs/achievements/'+x.id+'.png';
+$("#new_ach").fadeIn(1000);
+
+setTimeout(() => {
+ $("#new_ach").fadeOut(3000);
+
+
+}, 8000);
+
+
+}
+
+}
+
+function showTab(box, elem) {
+
+  console.log(box);
+  console.log("^BOX");
+  console.log(elem);
+  console.log("^ELEM");
+
+	let testlink="#"+(box)+">*:not(#"+(elem+"_box")+")";
+	console.log(testlink + "testlink");
+  let excluding=document.querySelectorAll(testlink);
+  console.log(excluding);
+  
+  for (let i=0; i<excluding.length; i++){
+  document.getElementById(excluding[i].id).classList.add('hidden');
+  }
+  
+  if(document.getElementById(elem+'_box').classList.contains("hidden")){
+  document.getElementById(elem+'_box').classList.remove('hidden');
+  }else{
+  document.getElementById(elem+'_box').classList.add('hidden');
+  }
+  
+}
+</script>
+</div>
+</body>
