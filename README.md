@@ -1,0 +1,1 @@
+THIS IS A PUBLIC COPY OF LOSERS OF NEAR KYIV NEOCITIES DOT ORG ! (since it is currently down)
